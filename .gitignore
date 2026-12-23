@@ -1,0 +1,12 @@
+/target
+/dist
+**/*.pdb
+**/*.ilk
+**/*.exp
+**/*.lib
+.vs
+.idea
+*.user
+Thumbs.db
+Desktop.ini
+installer/Output
